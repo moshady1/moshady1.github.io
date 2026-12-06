@@ -1,100 +1,389 @@
+HTML
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mohamed Shady | Entrepreneur & Travel Creator</title>
-<meta name="description" content="Mohamed Shady is a Libyan entrepreneur, founder of Zéa Cosmetics and General Manager at Golden Spear Travel & Tourism.">
-<meta name="keywords" content="Mohamed Shady, محمد شادي, Libya, Zéa Cosmetics, Golden Spear Travel, entrepreneur, travel">
-<meta property="og:title" content="Mohamed Shady | Entrepreneur & Travel Creator">
-<meta property="og:description" content="Business, travel and building brands from Libya to the world.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#080808">
-<style>
-:root{--bg:#080808;--panel:#111;--gold:#d5ad67;--gold2:#f0d39a;--white:#f7f5f0;--muted:#aaa49a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
-a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
-nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid #24211c}
-.brand{font-weight:700;letter-spacing:.18em;color:var(--gold2)}nav .links{display:flex;gap:24px;color:#d4d0c8;font-size:14px}
-.hero{min-height:78vh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;padding:70px 0}
-.kicker{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:bold}
-h1{font-size:clamp(42px,7vw,76px);line-height:1.04;margin:16px 0 20px;letter-spacing:-.04em}
-h1 span{color:var(--gold2)}.lead{font-size:19px;color:#c5c0b7;max-width:620px}
-.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-.btn{padding:12px 20px;border:1px solid var(--gold);border-radius:3px;font-weight:700;font-size:14px}
-.btn.primary{background:var(--gold);color:#15110b}
-.logo-card{background:radial-gradient(circle at 50% 35%,#262016,#0b0b0b 65%);border:1px solid #332a1b;padding:18px;border-radius:8px}
-.logo-card img{width:100%;display:block}
-section{padding:65px 0;border-top:1px solid #24211c}
-h2{font-size:30px;margin:0 0 18px} .sub{color:var(--muted);max-width:720px}
-.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:28px}
-.card{background:var(--panel);border:1px solid #29251f;padding:26px;border-radius:6px}
-.card .tag{color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
-.card h3{font-size:22px;margin:8px 0}.card p{color:#bdb7ad;margin-bottom:0}
-.pill{display:inline-block;border:1px solid #51432b;color:var(--gold2);padding:6px 10px;margin:8px 6px 0 0;font-size:12px}
-.contact{background:linear-gradient(120deg,#17130d,#0b0b0b);padding:36px;border:1px solid #3a2e1c;border-radius:6px}
-footer{padding:28px 0;color:#8f8a81;font-size:13px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.socials{display:flex;gap:18px;flex-wrap:wrap;color:var(--gold2);margin-top:20px}
-.ar{font-family:Tahoma,Arial,sans-serif}
-@media(max-width:720px){nav .links{gap:12px;font-size:12px}.hero{grid-template-columns:1fr;padding:48px 0}.logo-card{max-width:420px}.cards{grid-template-columns:1fr}h1{font-size:48px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>محمد شادي | Mohamed Shady - رجل أعمال ليبي</title>
+
+  <meta name="description" content="الموقع الرسمي لمحمد شادي Mohamed Shady، رجل أعمال ليبي، مؤسس Zéa Cosmetics والمدير العام لشركة Golden Spear Travel & Tourism. ريادة الأعمال والتجارة والسفر.">
+
+  <meta name="keywords" content="محمد شادي, Mohamed Shady, محمد شادي ليبيا, Mohamed Shady Libya, رجل أعمال ليبي, Zéa Cosmetics, Golden Spear Travel">
+
+  <meta name="author" content="Mohamed Shady">
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+
+  <link rel="canonical" href="https://moshady1.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="محمد شادي | Mohamed Shady">
+  <meta property="og:description" content="Libyan Entrepreneur | Founder of Zéa Cosmetics | General Manager at Golden Spear Travel">
+  <meta property="og:url" content="https://moshady1.github.io/">
+  <meta property="og:image" content="https://moshady1.github.io/ms-logo.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#080808">
+
+  <link rel="icon" href="ms-logo.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohamed Shady",
+    "alternateName": [
+      "محمد شادي",
+      "Mohamed Shady Libya"
+    ],
+    "url": "https://moshady1.github.io/",
+    "image": "https://moshady1.github.io/ms-logo.png",
+    "jobTitle": "Entrepreneur",
+    "description": "Libyan entrepreneur, founder of Zéa Cosmetics and General Manager at Golden Spear Travel & Tourism.",
+    "nationality": {
+      "@type": "Country",
+      "name": "Libya"
+    },
+    "sameAs": [
+      "https://www.tiktok.com/@Mohamedshadi11",
+      "https://www.instagram.com/Mdshady1",
+      "https://www.facebook.com/Mdshady2"
+    ]
+  }
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --gold: #d6b36a;
+      --gold-light: #f3d99b;
+      --black: #080808;
+      --white: #f7f4ed;
+      --gray: #aaa49a;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: Arial, Tahoma, sans-serif;
+      line-height: 1.8;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1100px, 90%);
+      margin: auto;
+    }
+
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid #29251e;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .brand {
+      color: var(--gold);
+      font-size: 21px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .nav-link {
+      color: var(--gray);
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 65px 15px;
+    }
+
+    .logo {
+      width: 175px;
+      height: 175px;
+      object-fit: contain;
+      margin-bottom: 25px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      letter-spacing: 4px;
+      font-size: 12px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(35px, 7vw, 65px);
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    h1 span {
+      color: var(--gold);
+    }
+
+    .arabic-name {
+      color: var(--gold-light);
+      font-size: 25px;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      color: var(--gray);
+      font-size: 15px;
+      letter-spacing: 2px;
+      direction: ltr;
+    }
+
+    .intro {
+      max-width: 650px;
+      color: #c3bdb2;
+      margin: 25px auto;
+      font-size: 16px;
+    }
+
+    .button {
+      display: inline-block;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 11px 28px;
+      margin-top: 15px;
+      transition: .3s;
+    }
+
+    .button:hover {
+      background: var(--gold);
+      color: #080808;
+    }
+
+    section {
+      padding: 75px 0;
+      border-top: 1px solid #24211b;
+    }
+
+    .section-title {
+      color: var(--gold);
+      font-size: 29px;
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .about {
+      max-width: 760px;
+      margin: auto;
+      text-align: center;
+      color: #c3bdb2;
+      font-size: 17px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      border: 1px solid #353027;
+      padding: 30px;
+      background: #10100f;
+      transition: .3s;
+    }
+
+    .card:hover {
+      border-color: var(--gold);
+      transform: translateY(-4px);
+    }
+
+    .card h3 {
+      color: var(--gold-light);
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--gray);
+      font-size: 15px;
+    }
+
+    .socials {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .socials a {
+      border: 1px solid #4a4030;
+      color: var(--gold-light);
+      padding: 12px 25px;
+      transition: .3s;
+    }
+
+    .socials a:hover {
+      background: var(--gold);
+      color: #080808;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      border-top: 1px solid #29251e;
+      color: #827c72;
+      font-size: 13px;
+    }
+
+    footer span {
+      color: var(--gold);
+    }
+
+    @media(max-width: 650px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: 75vh;
+      }
+
+      .logo {
+        width: 145px;
+        height: 145px;
+      }
+
+      nav {
+        flex-direction: column;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<div class="wrap">
-<nav>
-  <div class="brand">MS&nbsp; / &nbsp;MOHAMED SHADY</div>
-  <div class="links"><a href="#about">About</a><a href="#ventures">Ventures</a><a href="#connect">Connect</a></div>
-</nav>
-<main>
-<section class="hero" style="border:0">
-  <div>
-    <div class="kicker">Libyan Entrepreneur · Travel Creator</div>
-    <h1>Mohamed<br><span>Shady.</span></h1>
-    <p class="lead">Building businesses, developing brands and sharing meaningful travel experiences — from Libya to the world.</p>
-    <p class="ar" dir="rtl" style="color:#c5c0b7;font-size:17px">محمد شادي — رائد أعمال مهتم ببناء المشاريع وتطوير العلامات التجارية وصناعة تجارب سفر مميزة.</p>
-    <div class="actions"><a class="btn primary" href="#ventures">Explore my work</a><a class="btn" href="#connect">Connect with me</a></div>
-  </div>
-  <div class="logo-card"><img src="ms-logo.png" alt="Mohamed Shady MS gold monogram logo"></div>
-</section>
 
-<section id="about">
-  <div class="kicker">About</div><h2>Business with purpose. Experiences with value.</h2>
-  <p class="sub">I focus on building and growing businesses across beauty and travel, while sharing practical experiences from entrepreneurship, trade and exploring new destinations.</p>
-  <p class="sub ar" dir="rtl">أؤمن أن بناء الاسم يحتاج إلى عمل حقيقي واستمرارية. أشارك رحلتي في عالم الأعمال والسفر، والتجارب والدروس التي أتعلمها خلال الطريق.</p>
-</section>
-
-<section id="ventures">
-  <div class="kicker">My ventures</div><h2>Projects & leadership</h2>
-  <div class="cards">
-    <article class="card">
-      <div class="tag">Beauty · Brand building</div>
-      <h3>Zéa Cosmetics</h3>
-      <p>Founder & Owner. A cosmetics brand focused on creating products and a distinctive beauty identity.</p>
-      <a class="pill" href="https://www.instagram.com/zeacos.ly/" target="_blank" rel="noopener">Explore Zéa</a>
-    </article>
-    <article class="card">
-      <div class="tag">Travel · Tourism</div>
-      <h3>Golden Spear Travel & Tourism</h3>
-      <p>General Manager. Travel services, organized trips and travel experiences.</p>
-      <span class="pill">General Manager</span>
-    </article>
-  </div>
-</section>
-
-<section id="connect">
-  <div class="contact">
-    <div class="kicker">Connect</div>
-    <h2>Let's connect.</h2>
-    <p class="sub">For business, travel and professional collaborations, connect with me through my social channels.</p>
-    <div class="socials">
-      <a href="https://www.instagram.com/mdshady1/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.tiktok.com/@mohamedshadi11" target="_blank" rel="noopener">TikTok</a>
-      <a href="https://www.facebook.com/mdshady2" target="_blank" rel="noopener">Facebook</a>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="#">MOHAMED SHADY</a>
+        <a class="nav-link" href="#about">ABOUT ME | من أنا</a>
+      </nav>
     </div>
-  </div>
-</section>
-</main>
-<footer><span>© <span id="year">2026</span> Mohamed Shady. All rights reserved.</span><span>Entrepreneur · Business · Travel</span></footer>
-</div>
+  </header>
+
+  <main>
+
+    <div class="container">
+      <section class="hero" style="border:0">
+        <img class="logo" src="ms-logo.png" alt="Mohamed Shady MS Logo">
+
+        <p class="eyebrow">OFFICIAL PERSONAL WEBSITE</p>
+
+        <h1>MOHAMED <span>SHADY</span></h1>
+
+        <p class="arabic-name">محمد شادي</p>
+
+        <p class="subtitle">LIBYAN ENTREPRENEUR • BUSINESSMAN</p>
+
+        <p class="intro">
+          رجل أعمال ليبي مهتم بريادة الأعمال والتجارة والسفر،
+          أؤمن ببناء المشاريع وتحويل الأفكار إلى واقع.
+          أسعى دائماً للتطور وصناعة فرص جديدة.
+        </p>
+
+        <a href="#about" class="button">اكتشف المزيد | Discover More</a>
+      </section>
+    </div>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">من أنا | About Me</h2>
+
+        <div class="about">
+          <p>
+            أنا محمد شادي، رجل أعمال ليبي ومؤسس مشاريع في مجالات
+            مستحضرات التجميل والسفر والسياحة.
+          </p>
+
+          <p style="margin-top:18px;direction:ltr">
+            My name is Mohamed Shady, a Libyan entrepreneur
+            focused on business development, cosmetics,
+            travel and international opportunities.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ventures">
+      <div class="container">
+        <h2 class="section-title">المشاريع | Ventures</h2>
+
+        <div class="cards">
+
+          <div class="card">
+            <h3>Zéa Cosmetics</h3>
+            <p>Founder & Founder of the Brand</p>
+            <p style="margin-top:12px">
+              مؤسس علامة زيا لمستحضرات التجميل،
+              وهي علامة ليبية تهتم بالجمال والابتكار.
+            </p>
+            <a class="button" href="https://www.instagram.com/zeacos.ly/" target="_blank" rel="noopener">
+              Explore Brand
+            </a>
+          </div>
+
+          <div class="card">
+            <h3>Golden Spear</h3>
+            <p>General Manager</p>
+            <p style="margin-top:12px">
+              المدير العام لشركة الرمح الذهبي للسفر والسياحة،
+              المتخصصة في خدمات السفر والسياحة وبرامج الأعمال.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="social">
+      <div class="container">
+        <h2 class="section-title">تواصل معي | Connect</h2>
+
+        <div class="socials">
+          <a href="https://www.instagram.com/Mdshady1" target="_blank" rel="noopener">Instagram</a>
+
+          <a href="https://www.tiktok.com/@Mohamedshadi11" target="_blank" rel="noopener">TikTok</a>
+
+          <a href="https://www.facebook.com/Mdshady2" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 <span>Mohamed Shady</span>. All Rights Reserved.</p>
+    <p>Libya • Entrepreneur • Businessman</p>
+  </footer>
+
 </body>
 </html>
